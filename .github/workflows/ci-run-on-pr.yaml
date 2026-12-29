@@ -11,9 +11,9 @@ env:
 jobs:
   builder_images:
     strategy:
+      fail-fast: false
       matrix:
         pgversion:
-          - 14
           - 15
           - 16
           - 17
